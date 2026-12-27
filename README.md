@@ -76,8 +76,8 @@ Opening hours, capacity, cancellation window, vaccination checks, rewards and vi
 ## Photos and reviews
 
 All photos are listed in `frontend/src/lib/photos.ts`. They are stock photos, free under the Unsplash License and
-kept in `frontend/public/photos/`, with credits at `/credits`. They don't show your shop, team or customers, so replace them with
-your own as you take them. The hero pets also need an outline in `frontend/public/cutouts/`: an SVG shape with the same
+kept in `frontend/photos/`, with credits at `/credits`. They don't show your shop, team or customers, so replace them with
+your own as you take them, then run `npm run photos` in `frontend/` to make the sizes the site uses. The hero pets also need an outline in `frontend/public/cutouts/`: an SVG shape with the same
 proportions as the photo, which hides everything around the animal.
 
 Owners can review a visit once their pet is home. Press "Show on the site" at `/staff/reviews` to put one on the

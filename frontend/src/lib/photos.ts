@@ -4,7 +4,7 @@ export type PhotoInfo = { alt: string; by: string; page: string; focus?: string 
 
 /**
  * Every photograph on the site. All are free to use under the Unsplash License.
- * The files are in public/photos, named after their key here. They are stock photos: swap in your own pets, team and rooms as you take them.
+ * The originals are in photos/, named after their key here; `npm run photos` makes the sizes the site uses. They are stock photos: swap in your own pets, team and rooms as you take them.
  */
 export const photos = {
   corgi: { alt: "Corgi puppy with huge ears sitting against an orange wall", by: "Alvan Nee", page: "eoqnr8ikwFE", focus: "50% 60%" },

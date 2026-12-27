@@ -5,6 +5,6 @@ import { photos, type PhotoInfo, type PhotoName } from "@/lib/photos";
 export function Photo({ name, className = "", alt, style, ...rest }: { name: PhotoName; sizes: string } & Omit<ImageProps, "src" | "alt" | "fill"> & { alt?: string }) {
   const p: PhotoInfo = photos[name];
   return (
-    <Image src={`/photos/${name}.webp`} alt={alt ?? p.alt} fill className={`object-cover ${className}`} style={{ objectPosition: p.focus, ...style }} {...rest} />
+    <Image src={`/photos/${name}`} alt={alt ?? p.alt} fill className={`object-cover ${className}`} style={{ objectPosition: p.focus, ...style }} {...rest} />
   );
 }
