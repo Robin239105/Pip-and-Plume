@@ -6,6 +6,7 @@ import { DaycareDay, Facts, GentleHands, Questions, Reviews, VisitUs } from "@/c
 import { VisitStory } from "@/components/home/VisitStory";
 import { Peek } from "@/components/Cutout";
 import { Fluff, PawTrail } from "@/components/Doodles";
+import { PreviewScroll } from "@/components/PreviewScroll";
 import { Scene } from "@/components/Scene";
 import { StampCard } from "@/components/StampCard";
 import { getServices } from "@/lib/services";
@@ -14,6 +15,7 @@ export default async function Home() {
   const services = await getServices();
   return (
     <>
+      <PreviewScroll />
       <Hero />
       <Facts />
 

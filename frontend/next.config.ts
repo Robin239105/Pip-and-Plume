@@ -23,10 +23,12 @@ const nextConfig: NextConfig = {
       source: "/:path*",
       headers: [
         { key: "X-Content-Type-Options", value: "nosniff" },
-        { key: "X-Frame-Options", value: "DENY" },
         { key: "Referrer-Policy", value: "same-origin" },
       ],
     },
+    // Nobody may put this site in a frame, except that the portfolio may show the homepage (see PreviewScroll).
+    { source: "/:path+", headers: [{ key: "X-Frame-Options", value: "DENY" }] },
+    { source: "/", headers: [{ key: "Content-Security-Policy", value: "frame-ancestors https://alaminrobin.com" }] },
   ],
   turbopack: {
     rules: {
